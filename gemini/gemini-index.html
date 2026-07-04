@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MamaPutOnline | Taste The Difference...</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../gemini/gemini-index.css">
+</head>
+<body>
+
+    <!-- 1. Menu Section (Sticky Navigation) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <!-- <i class="fas fa-utensils"></i> MamaPutOnline -->
+                 <img src="" alt=""><i class="fas fa-utensils"></i> MamaPutOnline
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <header id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Taste The Difference...</h1>
+                <p class="tagline">Don't miss out on the ultimate authentic culinary experience. Order your favorite traditional meals fresh from our kitchen straight to your doorstep!</p>
+                <div class="cta-wrapper">
+                    <p class="cta-question">How would you like to receive your order?</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-delivery"><i class="fas fa-motorcycle"></i> Delivery</button>
+                        <button class="btn btn-pickup"><i class="fas fa-store"></i> Pickup</button>
+                    </div>
+                </div>
+            </div>
+            <!-- ========================================
+             I did the prompt engineering work for the hero image, by changing the image.
+             ======================================== -->
+            <div class="hero-image">
+                <!-- Fallback premium Nigerian food collage visualization -->
+                <!-- <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=800&q=80" alt="Egusi Soup, Semovita, and Nkwobi"> -->
+                 <img src="../mamaputonline-wps.webp" alt="MamaputOnline">
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Wrapper for Sidebar + Products & Services -->
+    <div class="main-wrapper" id="products">
+        <!-- 3. Side Panel (Category Navigation) -->
+        <aside class="sidebar">
+            <h3>Categories</h3>
+            <ul>
+                <li><a href="#cat-soup"><i class="fas fa-bowl-hot"></i> Soup</a></li>
+                <li><a href="#cat-swallows"><i class="fas fa-cookie"></i> Swallows</a></li>
+                <li><a href="#cat-rice"><i class="fas fa-plate-wheat"></i> Rice</a></li>
+                <li><a href="#cat-protein"><i class="fas fa-drumstick-bite"></i> Protein</a></li>
+                <li><a href="#cat-local"><i class="fas fa-pepper-hot"></i> Local Food</a></li>
+            </ul>
+        </aside>
+
+        <!-- 4. Product & Services Section -->
+        <main class="products-container">
+            
+            <!-- Dynamic Placeholder Section for "Services" context anchor link -->
+            <section id="services" class="services-anchor-section">
+                <div class="section-title-wrap">
+                    <h2>Our Services</h2>
+                    <p>Express Delivery, Event Catering, and Corporate Lunch Boxes tailored just for you.</p>
+                </div>
+            </section>
+
+            <!-- ============================
+             I did the Prompt engineering work for the product section, by changing the image.
+             ============================== -->
+            <!-- Row 1: Soup -->
+            <section id="cat-soup" class="product-row">
+                <h2 class="category-heading">Soup</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80" alt="Egusi Soup"> -->
+                         <img src="../egusi-soup-image-wps.webp" alt="Egusi soup">
+                        <div class="card-info"><h4>Egusi Soup</h4><p class="qty">Per Portion</p><p class="price">₦3,500</p></div>
+                        
+                    </div>
+                    <div class="product-card">
+                        <!-- <img src="https://images. unsplash.com/ photo-1540189549336-e6e99c3679f e?auto=format&fit=crop&w=400& q=80" alt="Nsala Soup"> -->
+                         <img src="../ofe-nsala-wps.jpg" alt="Ofe Nsala">
+                        <div class="card-info"><h4>Ofe Nsala </h4><p class="qty">Per Portion</p><p class="price">₦4,000</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=400&q=80" alt="Ora Soup"> -->
+                         <img src="../ora-soup-wps.jpg" alt="Ora soup">
+                        <div class="card-info"><h4>Ofe Ora</h4><p class="qty">Per Portion</p><p class="price">₦3,500</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=400&q=80" alt="Ewedu Soup"> -->
+                         <img src="../ewedu-soup-wps.jpeg" alt="Ewedu Soup">
+                        <div class="card-info"><h4>Ewedu Soup</h4><p class="qty">Per Portion</p><p class="price">₦2,500</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=400&q=80" alt="Edikang-Ikong Soup"> -->
+                        <img src="../edika-ikong-wps.jpg" alt="Edikang-Ikong Soup">
+                        <div class="card-info"><h4>Edikang-Ikong Soup</h4><p class="qty">Per Portion</p><p class="price">₦4,500</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=400&q=80" alt="Afang Soup"> -->
+                         <img src="../afang-soup-wps.jpg" alt="Afang Soup">  
+                        <div class="card-info"><h4>Afang Soup</h4><p class="qty">Per Portion</p><p class="price">₦4,200</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Bitterleaf Soup"> -->
+                         <img src="../onugbu-soup-wps.jpg" alt="Bitterleaf Soup">
+                        <div class="card-info"><h4>Bitterleaf Soup</h4><p class="qty">Per Portion</p><p class="price">₦3,500</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&w=400&q=80" alt="Ogbono & Okro Soup"> -->
+                         <img src="../ogbono&okro-wps.jpg" alt="Ogbono & Okro Soup">
+                        <div class="card-info"><h4>Ogbono & Okro Soup</h4><p class="qty">Per Portion</p><p class="price">₦3,000</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Row 2: Swallows -->
+            <section id="cat-swallows" class="product-row">
+                <h2 class="category-heading">Swallows</h2>
+                <div class="product-grid">
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1496116211227-72418522e843?auto=format&fit=crop&w=400&q=80" alt="Pounded Yam"> -->
+                         <img src="../pounded-yam-wps.jpg" alt="Pounded Yam">
+                        <div class="card-info"><h4>Pounded Yam</h4><p class="qty">1 Wrap</p><p class="price">₦1,000</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1496116211227-72418522e843?auto=format&fit=crop&w=400&q=80" alt="Fufu"> -->
+                         <img src="../fufu-wps.webp" alt="Fufu">
+                        <div class="card-info"><h4>Fufu</h4><p class="qty">1 Wrap</p><p class="price">₦700</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1496116211227-72418522e843?auto=format&fit=crop&w=400&q=80" alt="Eba"> -->
+                         <img src="../eba-wps.jpg" alt="Eba">
+                        <div class="card-info"><h4>Eba</h4><p class="qty">1 Wrap</p><p class="price">₦600</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1496116211227-72418522e843?auto=format&fit=crop&w=400&q=80" alt="Semolina"> -->
+                         <img src="../semo-wps.jpg" alt="Semovita">
+                        <div class="card-info"><h4>Semovita</h4><p class="qty">1 Wrap</p><p class="price">₦900</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1496116211227-72418522e843?auto=format&fit=crop&w=400&q=80" alt="Amala"> -->
+                         <img src="../Amala-wps.jpg" alt="Amala">
+                        <div class="card-info"><h4>Amala</h4><p class="qty">1 Wrap</p><p class="price">₦800</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1496116211227-72418522e843?auto=format&fit=crop&w=400&q=80" alt="Wheat"> -->
+                         <img src="../wheat-wps.jpg" alt="Wheat">
+                        <div class="card-info"><h4>Wheat</h4><p class="qty">1 Wrap</p><p class="price">₦1,000</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Row 3: Rice -->
+            <section id="cat-rice" class="product-row">
+                <h2 class="category-heading">Rice</h2>
+                <div class="product-grid">
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=400&q=80" alt="White Rice & Tomato-Stew"> -->
+                         <img src="../white-rice-wps.jpg" alt="white-Rice & Tomato-Stew">
+                        <div class="card-info"><h4>White Rice & Tomato-Stew</h4><p class="qty">Per Plate</p><p class="price">₦2,500</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=400&q=80" alt="Jollof Rice"> -->
+                         <img src="../Jollof-Rice-wps.jpg" alt="Jollof Rice">
+                        <div class="card-info"><h4>Jollof Rice</h4><p class="qty">Per Plate</p><p class="price">₦3,000</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=400&q=80" alt="White Rice & Banga-Stew"> -->
+                         <img src="../white-rice&banga-wps.jpg" alt="White Rice & Banga-Stew">
+                        <div class="card-info"><h4>White Rice & Banga-Stew</h4><p class="qty">Per Plate</p><p class="price">₦3,200</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=400&q=80" alt="Fried Rice"> -->
+                         <img src="../fried-rice-wps.jpg" alt="Fried Rice">
+                        <div class="card-info"><h4>Fried Rice</h4><p class="qty">Per Plate</p><p class="price">₦3,000</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=400&q=80" alt="White Rice & Sauce"> -->
+                         <img src="../white-rice&Sauce-wps.webp" alt="White Rice & Sauce">
+                        <div class="card-info"><h4>White Rice & Sauce</h4><p class="qty">Per Plate</p><p class="price">₦2,800</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=400&q=80" alt="Coconut Rice"> -->
+                         <img src="../coconut-rice-wps.jpg" alt="">
+                        <div class="card-info"><h4>Coconut Rice</h4><p class="qty">Per Plate</p><p class="price">₦3,500</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=400&q=80" alt="Red Oil Rice"> -->
+                         <img src="../palm-oil-rice-wps.jpg" alt="Palm Oil Rice">
+                        <div class="card-info"><h4>Palm Oil Rice</h4><p class="qty">Per Plate</p><p class="price">₦2,200</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Row 4: Protein -->
+            <section id="cat-protein" class="product-row">
+                <h2 class="category-heading">Protein</h2>
+                <div class="product-grid">
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=400&q=80" alt="Fried Chicken"> -->
+                         <img src="../fried-chicken-wps.jpg" alt="Fried Chicken">
+                        <div class="card-info"><h4>Fried Chicken</h4><p class="qty">1 Piece</p><p class="price">₦1,500</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80" alt="Cow-Beef"> -->
+                         <img src="../smoked-cow-beef-wps.webp" alt="Smoked Cow-Beef">
+                        <div class="card-info"><h4>Cow-Beef</h4><p class="qty">1 Piece</p><p class="price">₦800</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=400&q=80" alt="Roasted Chicken"> -->
+                         <img src="../roasted-chicken-wps.jpg" alt="">
+                        <div class="card-info"><h4>Roasted Chicken</h4><p class="qty">1 Piece</p><p class="price">₦2,000</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=400&q=80" alt="Roasted Fish"> -->
+                         <img src="../roasted-fish-wps.jpg" alt="Roasted Fish">
+                        <div class="card-info"><h4>Roasted Fish</h4><p class="qty">1 Portion</p><p class="price">₦4,000</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=400&q=80" alt="Catfish Pepper-Soup"> -->
+                         <img src="../cat-fish-pepper-soup-wps.JPG" alt="CatFish Pepper Soup">
+                        <div class="card-info"><h4>Catfish Pepper-Soup</h4><p class="qty">1 Bowl</p><p class="price">₦4,500</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=400&q=80" alt="Chicken Pepper Soup"> -->
+                         <img src="../chicken-pepper-soup-wps.jpg" alt="Chicken Pepper Soup">
+                        <div class="card-info"><h4>Chicken Pepper Soup</h4><p class="qty">1 Bowl</p><p class="price">₦3,800</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=400&q=80" alt="Goat Meat Pepper Soup"> -->
+                         <img src="../goat-meat-pepper-soup-wps.webp" alt="Goat Meat Pepper Soup">
+                        <div class="card-info"><h4>Goat Meat Pepper Soup</h4><p class="qty">1 Bowl</p><p class="price">₦4,200</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80" alt="Nkwobi"> -->
+                         <img src="../nkwobi-wps.jpg" alt="Nkwobi">
+                        <div class="card-info"><h4>Nkwobi</h4><p class="qty">1 Portion</p><p class="price">₦3,500</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Row 5: Local Food -->
+            <section id="cat-local" class="product-row">
+                <h2 class="category-heading">Local Food</h2>
+                <div class="product-grid">
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&w=400&q=80" alt="Abacha"> -->
+                         <img src="../Abacha-wps.jpg" alt="">
+                        <div class="card-info"><h4>Abacha</h4><p class="qty">1 Plate</p><p class="price">₦2,000</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80" alt="Akidi-Beans"> -->
+                         <img src="../akidi-na-ji-wps.jpg" alt="Akidi na Ji">
+                        <div class="card-info"><h4>Akidi na Ji</h4><p class="qty">1 Portion</p><p class="price">₦1,500</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&w=400&q=80" alt="Abacha and Akidi"> -->
+                         <img src="../abacha-na-akidi-wps.jpg" alt="">
+                        <div class="card-info"><h4>Abacha and Akidi</h4><p class="qty">1 Plate</p><p class="price">₦2,800</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80" alt="Fio-Fio and Achicha"> -->
+                         <img src="../fio-fio-na-achicha-wps.jpg" alt="">
+                        <div class="card-info"><h4>Fio-Fio and Achicha</h4><p class="qty">1 Plate</p><p class="price">₦3,000</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=400&q=80" alt="Ugba Sauce"> -->
+                         <img src="../ugba-sauce-wps.jpg" alt="Ugba Sauce">
+                        <div class="card-info"><h4>Ugba Sauce</h4><p class="qty">1 Portion</p><p class="price">₦1,200</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=400&q=80" alt="Kpomo and Ugba"> -->
+                         <img src="../kpomo-and-ugba-wps.jpg" alt="Kpomo and Ugba">
+                        <div class="card-info"><h4>Kpomo and Ugba</h4><p class="qty">1 Plate</p><p class="price">₦2,500</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=400&q=80" alt="Porridge Yam"> -->
+                         <img src="../porridge-yam-wps.jpg" alt="Porridge Yam">
+                        <div class="card-info"><h4>Porridge Yam</h4><p class="qty">Per Plate</p><p class="price">₦2,000</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=400&q=80" alt="Porridge Beans"> -->
+                         <img src="../porridge-beans-and plantain-wps.webp" alt="Porridge Beans and Plantain">
+                        <div class="card-info"><h4>Porridge Beans</h4><p class="qty">Per Plate</p><p class="price">₦1,800</p></div>
+                    </div>
+
+                    <div class="product-card">
+                        <!-- <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=400&q=80" alt="Fried Plantain"> -->
+                         <img src="../fried-plantain-and-sauce-wps.jpg" alt="Fried Plantain">
+                        <div class="card-info"><h4>Fried Plantain</h4><p class="qty">1 Portion</p><p class="price">₦1,000</p></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- 5. About Us Section -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <!-- ====================================
+             I did the Prompt Engineer here by changing the About image to make it visual friendly.
+             ==================================== -->
+            <div class="about-left">
+                <!-- <img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&w=700&q=80" alt="Abacha, Ugba, and Kpomo"> -->
+                 <img src="../nigerian-Delicacy-wps.webp" alt="Nigerian Delicacy">
+            </div>
+            <div class="about-right">
+                <h2>About Us</h2>
+                <p>Welcome to MamaPutOnline, your premier digital destination for authentic, deeply flavorful, and hygienically prepared local Nigerian delicacies. We bridge the gap between busy schedules and the nostalgic taste of home-cooked meals, preparing every dish with traditional stones, custom spices, and absolute passion.</p>
+                
+                <h3 class="why-us-title">Why You Should Buy From Us?</h3>
+                <ul class="why-us-list">
+                    <li><i class="fas fa-check-circle"></i> <strong>100% Authentic Ingredients:</strong> Sourced straight from local markets.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Freshly Made to Order:</strong> No stale storage; everything arrives steaming hot.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Rapid & Safe Delivery:</strong> Advanced routing systems keep your hunger short-lived.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Hygienic Standards:</strong> Prepared under state-of-the-art cleanliness.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-title-wrap">
+            <h2>Get In Touch</h2>
+            <p>Have an issue with your order, or planning an event? Drop us a line!</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-left">
+                <h3>Contact Information</h3>
+                <p class="contact-email"><i class="fas fa-envelope"></i> Contact Us on <a href="mailto:Customercare@mamaputonline.com">Customercare@mamaputonline.com</a></p>
+                <div class="social-icons">
+                    <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="contact-right">
+                <form class="contact-form" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-submit">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Footer Section (Sticky/Fixed to Bottom Design option or regular bottom) -->
+    <footer class="footer-sticky">
+        <div class="footer-container">
+            <div class="footer-left">
+                <a href="#home" class="footer-logo"><i class="fas fa-utensils"></i> MamaPutOnline</a>
+                <a href="#" class="footer-link-sub">Terms and Conditions</a>
+            </div>
+            <div class="footer-center">
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+                <a href="#" class="footer-link-sub">Privacy Policy</a>
+            </div>
+            <div class="footer-right">
+                <p>Your feedback is valuable to us.</p>
+                <button class="btn-feedback" onclick="alert('Thank you for choosing to provide feedback!')">Submit Feedback</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple Script for Mobile Hamburger Menu Toggle -->
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
